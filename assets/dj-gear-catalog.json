@@ -1,0 +1,2952 @@
+{
+  "meta": {
+    "version": "2026.4",
+    "updated": "28 October 2026",
+    "currency": "USD",
+    "disclosure": "Prices shown are Offbeat benchmark planning estimates (October 2026), not real-time merchant quotes. Retailer pricing, shipping, and availability change dynamically. Retailer links may generate affiliate referral commissions for Offbeat (such as via Amazon Associates) at no extra cost to you."
+  },
+  "categories": [
+    {
+      "id": "controllers",
+      "name": "DJ Controllers & Decks",
+      "icon": "🎛️",
+      "desc": "Hardware controllers, standalone DJ systems, and digital mixers."
+    },
+    {
+      "id": "headphones",
+      "name": "DJ Headphones",
+      "icon": "🎧",
+      "desc": "Closed-back monitoring headphones with rotatable ear cups."
+    },
+    {
+      "id": "speakers",
+      "name": "Monitors & PA Speakers",
+      "icon": "🔊",
+      "desc": "Active studio monitors and high-output PA speakers."
+    },
+    {
+      "id": "microphones",
+      "name": "Microphones & Vocals",
+      "icon": "🎤",
+      "desc": "Dynamic vocal microphones for MCing, weddings, and club hosts."
+    },
+    {
+      "id": "laptops",
+      "name": "Host Device / Platform",
+      "icon": "💻",
+      "desc": "A computer or supported mobile device running DJ software; standalone systems have their own playback environment."
+    },
+    {
+      "id": "stands",
+      "name": "Stands & Mounting",
+      "icon": "🏗️",
+      "desc": "Elevated DJ laptop stands and ergonomic booth mounts."
+    },
+    {
+      "id": "storage",
+      "name": "USB Media & Storage",
+      "icon": "💾",
+      "desc": "High-speed solid-state flash drives for CDJ and standalone performance."
+    },
+    {
+      "id": "cables",
+      "name": "Audio Cables & Adapters",
+      "icon": "🔌",
+      "desc": "Balanced XLR, Dual RCA, 1/4\" TS cables, and gold headphone adapters."
+    }
+  ],
+  "items": [
+    {
+      "id": "pioneer-ddj-flx4",
+      "category": "controllers",
+      "brand": "Pioneer DJ",
+      "model": "DDJ-FLX4",
+      "price": 329,
+      "channels": 2,
+      "software_unlocks": [
+        "rekordbox",
+        "Serato DJ Lite",
+        "Traktor Play"
+      ],
+      "master_outputs": [
+        "RCA (Unbalanced)"
+      ],
+      "headphone_jack": "3.5mm (1/8\")",
+      "standalone": false,
+      "stems_support": true,
+      "ideal_for": "Two-channel PC/Mac or selected mobile setups where RCA output and the software path fit.",
+      "tagline": "A current two-channel controller with USB-C, built-in audio and several distinct software paths. Check the exact app license, OS and output needs.",
+      "image": "assets/img/products/pioneer-ddj-flx4.svg",
+      "slug": "pioneer-ddj-flx4-review.html",
+      "amazon_search": "Pioneer DJ DDJ-FLX4 2-Channel DJ Controller",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "Consider when its two-channel layout, RCA output and supported app/OS path match the setup.",
+      "product_photo": {
+        "src": "assets/img/products/photos/pioneer-ddj-flx4-commons.jpg",
+        "alt": "Pioneer DJ DDJ-FLX4 photographed at the Taipei Media School booth",
+        "credit": "Solomon203 / Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Pioneer_DDJ-FLX4_at_Taipei_Media_School_booth_20250810.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modification": "Rotated 180° to correct orientation and resized to 1920 × 1080."
+      },
+      "price_basis": "Pioneer DJ Store US listing at $329, checked 2026-10-25; see pioneer-ddj-flx4-review.html. Retail prices and stock vary.",
+      "price_source": "https://pioneerdjstore.com/products/ddj-flx4",
+      "software_support": [
+        "Traktor Pro 4.4.0+ (plug-and-play; separate license)",
+        "djay (basic app available free on supported PC/Mac; djay Pro paid)"
+      ],
+      "mobile_support": "Selected rekordbox modes on iPhone/iPad and Android; app, OS, connection and power requirements vary.",
+      "mobile_app_support": [
+        "rekordbox for iOS",
+        "rekordbox for Android"
+      ],
+      "mobile_support_source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-flx4/",
+      "outputs": [
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA (unbalanced) master"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "PIODDJFLX4",
+          "url": "https://www.zzounds.com/item--PIODDJFLX4",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Pioneer+DJ+DDJ-FLX4+2-Channel+DJ+Controller&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Pioneer+DJ+DDJ-FLX4",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Pioneer+DJ+DDJ-FLX4",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "pioneer-ddj-flx2",
+      "category": "controllers",
+      "brand": "AlphaTheta / Pioneer DJ",
+      "model": "DDJ-FLX2",
+      "price": 199,
+      "channels": 2,
+      "software_unlocks": [
+        "rekordbox",
+        "Serato DJ Lite",
+        "djay basic pre-cueing / Sampler"
+      ],
+      "software_support": [
+        "djay Pro for Mac/Windows (full PRO requires paid subscription)"
+      ],
+      "software_notes": "FLX2 unlocks selected djay hardware features, not the full djay PRO subscription. Serato DJ Lite is free; Serato DJ Pro requires a separate license.",
+      "mobile_support": "rekordbox and djay on compatible iOS/Android devices via supported USB-C or Bluetooth MIDI modes; verify app, power and audio routing.",
+      "mobile_app_support": ["rekordbox for iOS/Android","djay for iOS/Android"],
+      "mobile_support_source": "https://alphatheta.com/en/information/introducing-ddj-flx2-compact-2-channel-dj-controller/",
+      "master_outputs": [
+        "3.5mm Aux (Unbalanced)"
+      ],
+      "headphone_jack": "3.5mm (1/8\")",
+      "standalone": false,
+      "stems_support": true,
+      "ideal_for": "Ultra-portable smartphone and tablet DJing",
+      "tagline": "Entry-level ultra-compact controller with Bluetooth LE and multi-app support.",
+      "image": "assets/img/products/pioneer-ddj-flx2.svg",
+      "slug": "ddj-flx2-review.html",
+      "amazon_search": "AlphaTheta DDJ-FLX2 DJ Controller",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "outputs": [
+        {
+          "connector": "jack35",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "3.5 mm stereo master"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "APTDDJFLX2",
+          "url": "https://www.zzounds.com/item--APTDDJFLX2",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($189.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=AlphaTheta+Pioneer+DJ+DDJ-FLX2&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=AlphaTheta+DDJ-FLX2",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=AlphaTheta+DDJ-FLX2",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "pioneer-ddj-flx10",
+      "category": "controllers",
+      "brand": "Pioneer DJ",
+      "model": "DDJ-FLX10",
+      "price": 1729,
+      "channels": 4,
+      "software_unlocks": [
+        "rekordbox",
+        "Serato DJ Pro",
+        "DVS ready"
+      ],
+      "master_outputs": [
+        "XLR (Balanced)",
+        "RCA (Unbalanced)",
+        "Booth (1/4\" TRS Balanced)"
+      ],
+      "headphone_jack": "1/4\" and 3.5mm",
+      "standalone": false,
+      "stems_support": true,
+      "ideal_for": "Professional club DJs, mobile pros, and live mashup performers",
+      "tagline": "Flagship 4-channel club controller with dedicated hardware Stem buttons and On-Jog screens.",
+      "image": "assets/img/products/pioneer-ddj-flx10.svg",
+      "slug": "pioneer-ddj-flx10-review.html",
+      "amazon_search": "Pioneer DJ DDJ-FLX10 4-Channel DJ Controller",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The club-layout deck for four-deck sets",
+      "outputs": [
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "master",
+          "label": "XLR master"
+        },
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA master"
+        },
+        {
+          "connector": "trs",
+          "channels": 2,
+          "balanced": true,
+          "role": "booth",
+          "label": "Booth 1/4-inch TRS"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "PIODDJFLX10",
+          "url": "https://www.zzounds.com/item--PIODDJFLX10",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Pioneer+DJ+DDJ-FLX10+4-Channel+DJ+Controller&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Pioneer+DJ+DDJ-FLX10",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Pioneer+DJ+DDJ-FLX10",
+          "status": "search_fallback"
+        }
+      },
+      "price_basis": "pioneer-ddj-flx10-review.html: approximately $1,729 street price in October 2026; $1,599 MSRP. Retail prices vary."
+    },
+    {
+      "id": "alphatheta-ddj-grv6",
+      "category": "controllers",
+      "brand": "AlphaTheta",
+      "model": "DDJ-GRV6",
+      "price": 1000,
+      "channels": 4,
+      "software_unlocks": [
+        "rekordbox",
+        "Serato DJ Pro"
+      ],
+      "mobile_support": "rekordbox for iOS/Android via USB-C; mobile playback uses only channels 1 and 2, with no Bluetooth. Verify power and host compatibility.",
+      "mobile_app_support": ["rekordbox for iOS/Android"],
+      "mobile_support_source": "https://alphatheta.com/en/product/dj-controller/ddj-grv6/black/",
+      "master_outputs": [
+        "1/4\" TRS (Balanced)",
+        "RCA (Unbalanced)",
+        "Booth (RCA)"
+      ],
+      "headphone_jack": "1/4\" and 3.5mm",
+      "standalone": false,
+      "stems_support": true,
+      "ideal_for": "Groove Circuit remixing, 4-deck club sets, and advanced transitions",
+      "tagline": "4-channel controller with dedicated Groove Circuit drum replacement and club-standard CDJ layout.",
+      "image": "assets/img/products/alphatheta-ddj-grv6.svg",
+      "slug": "ddj-grv6-review.html",
+      "amazon_search": "AlphaTheta DDJ-GRV6 4-Channel Controller",
+      "spec_source": "https://www.pioneerdj.com/hi-in/product/controller/ddj-grv6/black/overview/",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "outputs": [
+        {
+          "connector": "trs",
+          "channels": 2,
+          "balanced": true,
+          "role": "master",
+          "label": "1/4-inch TRS master"
+        },
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA master"
+        },
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "booth",
+          "label": "Booth RCA"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "APTDDJGRV6",
+          "url": "https://www.zzounds.com/item--APTDDJGRV6",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=AlphaTheta+DDJ-GRV6+4-Channel+DJ+Controller&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=AlphaTheta+DDJ-GRV6",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=AlphaTheta+DDJ-GRV6",
+          "status": "search_fallback"
+        }
+      },
+      "price_basis": "ddj-grv6-review.html: approximately $1,000; a rounded planning estimate, not a current quote."
+    },
+    {
+      "id": "traktor-kontrol-s2-mk3",
+      "category": "controllers",
+      "brand": "Native Instruments",
+      "model": "Traktor Kontrol S2 MK3",
+      "price": 339,
+      "channels": 2,
+      "software_unlocks": [
+        "Traktor Pro 4"
+      ],
+      "master_outputs": [
+        "RCA (Unbalanced)",
+        "3.5mm Aux"
+      ],
+      "headphone_jack": "3.5mm (1/8\")",
+      "standalone": false,
+      "stems_support": true,
+      "ideal_for": "Electronic and techno DJs who prefer Traktor Pro 4 precision",
+      "tagline": "Precise jog wheels, full Traktor Pro 4 license included, and Mixer FX macros.",
+      "image": "assets/img/products/traktor-s2-mk3.svg",
+      "slug": "best-dj-controllers-for-beginners.html",
+      "amazon_search": "Native Instruments Traktor Kontrol S2 MK3",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "outputs": [
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA master"
+        },
+        {
+          "connector": "jack35",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "3.5 mm master"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "NATKONS2MK3",
+          "url": "https://www.zzounds.com/item--NATKONS2MK3",
+          "status": "verified_unavailable",
+          "type": "exact",
+          "sold_as": "unit",
+          "alternative_sku": "NATTRAKMX2",
+          "alternative_url": "https://www.zzounds.com/item--NATTRAKMX2",
+          "alternative_name": "Traktor MX2",
+          "note": "Discontinued at zZounds; replaced by Traktor MX2 ($449)."
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Traktor+Kontrol+S2+Mk3+DJ+Controller&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Traktor+Kontrol+S2+MK3",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Traktor+Kontrol+S2+MK3",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "denon-prime-4-plus",
+      "category": "controllers",
+      "brand": "Denon DJ",
+      "model": "Prime 4+",
+      "price": 2199,
+      "channels": 4,
+      "software_unlocks": [
+        "Engine DJ Standalone",
+        "Serato DJ Pro"
+      ],
+      "software_support": [
+        "VirtualDJ (paid Pro Infinity or Pro subscription required)"
+      ],
+      "software_notes": "Serato DJ Pro hardware-unlocks in computer mode. VirtualDJ works in computer mode but requires a separately paid VirtualDJ Pro license.",
+      "master_outputs": [
+        "XLR (Balanced)",
+        "RCA (Unbalanced)",
+        "Booth XLR (Balanced)",
+        "Zone XLR (Balanced)"
+      ],
+      "headphone_jack": "1/4\" and 3.5mm",
+      "standalone": true,
+      "stems_support": true,
+      "ideal_for": "Mobile DJs, wedding pros, and festival stages requiring zero-laptop standalone power",
+      "tagline": "The most powerful standalone 4-deck DJ system with 10\" HD touchscreen and zone output.",
+      "image": "assets/img/products/denon-prime-4-plus.svg",
+      "slug": "xdj-az-vs-denon-prime-4-plus.html",
+      "amazon_search": "Denon DJ Prime 4 Plus Standalone DJ System",
+      "spec_source": "https://www.denondj.com/prime-4-plus",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The standalone system we recommend when the budget allows",
+      "outputs": [
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "master",
+          "label": "XLR master"
+        },
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA master"
+        },
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "booth",
+          "label": "Booth XLR (balanced)"
+        },
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "zone",
+          "label": "Zone XLR (balanced)"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "DENPRIME4PLUS",
+          "url": "https://www.zzounds.com/item--DENPRIME4PLUS",
+          "status": "verified_unavailable",
+          "type": "exact",
+          "sold_as": "unit",
+          "alternative_sku": "DENPRIME4G2",
+          "alternative_url": "https://www.zzounds.com/item--DENPRIME4G2",
+          "alternative_name": "Denon DJ PRIME 4 G2",
+          "note": "Discontinued at zZounds; replaced by PRIME 4 G2 ($2,599)."
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Denon+DJ+Prime+4+Plus+Standalone+DJ+System&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Denon+DJ+Prime+4+Plus",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Denon+DJ+Prime+4+Plus",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "denon-prime-go",
+      "category": "controllers",
+      "brand": "Denon DJ",
+      "model": "Prime GO",
+      "price": 999,
+      "channels": 2,
+      "software_unlocks": [
+        "Engine DJ Standalone"
+      ],
+      "software_support": [
+        "VirtualDJ (paid Pro license; Engine OS 2.3.0+)"
+      ],
+      "software_notes": "Original PRIME GO supports VirtualDJ in computer mode with a paid Pro license. djay Pro is not included; confirm its exact host OS, app version and licensing independently before relying on that workflow. Serato DJ Pro is not supported.",
+      "master_outputs": [
+        "XLR (Balanced)",
+        "RCA (Unbalanced)",
+        "Booth (1/4\" TRS)"
+      ],
+      "headphone_jack": "1/4\" and 3.5mm",
+      "standalone": true,
+      "stems_support": false,
+      "ideal_for": "Beach sets, outdoor popups, mobile rehearsals, and travel DJing",
+      "tagline": "Rechargeable battery-powered standalone 2-channel console with built-in Wi-Fi streaming.",
+      "image": "assets/img/products/denon-prime-go.svg",
+      "slug": "denon-prime-go-review.html",
+      "amazon_search": "Denon DJ Prime GO Rechargeable DJ Console",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "outputs": [
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "master",
+          "label": "XLR master"
+        },
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA master"
+        },
+        {
+          "connector": "trs",
+          "channels": 2,
+          "balanced": true,
+          "role": "booth",
+          "label": "Booth 1/4-inch TRS"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "DENPRIMEGO",
+          "url": "https://www.zzounds.com/item--DENPRIMEGO",
+          "status": "verified_unavailable",
+          "type": "exact",
+          "sold_as": "unit",
+          "alternative_sku": "DENPRIMEGOPLUS",
+          "alternative_url": "https://www.zzounds.com/item--DENPRIMEGOPLUS",
+          "alternative_name": "Denon DJ PRIME GO+",
+          "note": "Discontinued at zZounds; replaced by PRIME GO+ ($958)."
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Denon+DJ+Prime+GO+Standalone+DJ+System&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Denon+DJ+Prime+GO",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Denon+DJ+Prime+GO",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "hercules-inpulse-500",
+      "category": "controllers",
+      "brand": "Hercules",
+      "model": "DJControl Inpulse 500",
+      "price": 299,
+      "channels": 2,
+      "software_unlocks": [
+        "DJUCED",
+        "Serato DJ Lite"
+      ],
+      "master_outputs": [
+        "1/4\" TS (Dual)",
+        "RCA (Unbalanced)"
+      ],
+      "headphone_jack": "1/4\" and 3.5mm",
+      "standalone": false,
+      "stems_support": true,
+      "ideal_for": "Beginners seeking sturdy metal chassis, retractable feet, and dual 1/4\" outputs",
+      "tagline": "Sturdy build with hardware beatmatch guide lights and AUX audio filtering.",
+      "image": "assets/img/products/hercules-inpulse-500.svg",
+      "slug": "best-dj-controllers-under-300.html",
+      "amazon_search": "Hercules DJControl Inpulse 500 DJ Controller",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "Best value two-channel deck with real outputs",
+      "outputs": [
+        {
+          "connector": "ts",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "Dual 1/4-inch TS master"
+        },
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA master"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "HERDJCINPULSE500",
+          "url": "https://www.zzounds.com/item--HERDJCINPULSE500",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($299.99)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Hercules+DJControl+Inpulse+500&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Hercules+DJControl+Inpulse+500",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Hercules+DJControl+Inpulse+500",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "rane-four",
+      "category": "controllers",
+      "brand": "RANE",
+      "model": "RANE FOUR",
+      "price": 1699,
+      "channels": 4,
+      "software_unlocks": [
+        "Serato DJ Pro",
+        "Serato DVS"
+      ],
+      "master_outputs": [
+        "XLR (Balanced)",
+        "RCA (Unbalanced)",
+        "Booth (1/4\" TRS Balanced)"
+      ],
+      "headphone_jack": "1/4\" and 3.5mm",
+      "standalone": false,
+      "stems_support": true,
+      "ideal_for": "Open-format scratch DJs and performance remixers using Serato Stems",
+      "tagline": "Industry-leading dedicated Serato Stems controls with OLED display jog wheels and MAG FOUR crossfader.",
+      "image": "assets/img/products/rane-four.svg",
+      "slug": "best-dj-controllers-2026.html",
+      "amazon_search": "Rane Four 4-Channel Serato Stems DJ Controller",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "outputs": [
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "master",
+          "label": "XLR master"
+        },
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA master"
+        },
+        {
+          "connector": "trs",
+          "channels": 2,
+          "balanced": true,
+          "role": "booth",
+          "label": "Booth 1/4-inch TRS"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "RNEFOUR",
+          "url": "https://www.zzounds.com/item--RNEFOUR",
+          "status": "verified_unavailable",
+          "type": "exact",
+          "sold_as": "unit",
+          "alternative_sku": "RNESYSTEMONE",
+          "alternative_url": "https://www.zzounds.com/item--RNESYSTEMONE",
+          "alternative_name": "RANE SYSTEM ONE",
+          "note": "Discontinued at zZounds; see RANE SYSTEM ONE."
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Rane+Four+DJ+Controller&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=RANE+FOUR",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=RANE+FOUR",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "alphatheta-xdj-az",
+      "category": "controllers",
+      "brand": "AlphaTheta",
+      "model": "XDJ-AZ",
+      "price": 3199,
+      "channels": 4,
+      "software_unlocks": [
+        "rekordbox Performance (Hardware Unlock)",
+        "Serato DJ Pro (Hardware Unlock)"
+      ],
+      "master_outputs": [
+        "XLR (Balanced)",
+        "RCA (Unbalanced)",
+        "Booth (1/4\" TRS)"
+      ],
+      "headphone_jack": "1/4\" and 3.5mm",
+      "standalone": true,
+      "stems_support": true,
+      "ideal_for": "Club-prep DJs, festival performers, and high-end mobile pros requiring 4-deck club continuity",
+      "tagline": "Flagship 4-deck all-in-one DJ system with club-standard layout, 10.1\" touchscreen, and Spotify StreamingDirectPlay.",
+      "image": "assets/img/products/alphatheta-xdj-az.svg",
+      "slug": "xdj-az-vs-denon-prime-4-plus.html",
+      "amazon_search": "AlphaTheta XDJ-AZ Standalone DJ System",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The flagship club-prep standalone system",
+      "outputs": [
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "master",
+          "label": "XLR master"
+        },
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA master"
+        },
+        {
+          "connector": "trs",
+          "channels": 2,
+          "balanced": true,
+          "role": "booth",
+          "label": "Booth 1/4-inch TRS"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "APTXDJAZ",
+          "url": "https://www.zzounds.com/item--APTXDJAZ",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=AlphaTheta+XDJ-AZ+Professional+DJ+System&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=AlphaTheta+XDJ-AZ",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=AlphaTheta+XDJ-AZ",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "denon-prime-4-g2",
+      "category": "controllers",
+      "brand": "Denon DJ",
+      "model": "PRIME 4 G2",
+      "price": 2599,
+      "channels": 4,
+      "software_unlocks": [
+        "Engine DJ 5.0 Standalone",
+        "Engine Lighting (SoundSwitch DMX)"
+      ],
+      "software_notes": "Operates standalone with Engine DJ 5.0 and native SoundSwitch DMX lighting. Computer-mode controller support for Serato DJ Pro, Algoriddim djay, and VirtualDJ is anticipated in future updates, not currently available at launch (unlike PRIME 4+ which unlocks Serato DJ Pro today).",
+      "master_outputs": [
+        "XLR (Balanced)",
+        "RCA (Unbalanced)",
+        "Booth (XLR Balanced)",
+        "Zone XLR (Balanced)"
+      ],
+      "headphone_jack": "1/4\" and 3.5mm",
+      "standalone": true,
+      "stems_support": true,
+      "ideal_for": "Event pros, mobile DJs, and creative performers requiring standalone onboard Stems rendering, 8\" jogs, and direct DMX lighting without a laptop",
+      "tagline": "Next-generation 4-deck standalone system with onboard Stems rendering, MPCe 3D pads, and built-in 3-pin DMX output (Engine DJ OS standalone; computer mode anticipated in future updates).",
+      "image": "assets/img/products/denon-prime-4-g2.svg",
+      "slug": "xdj-az-vs-denon-prime-4-plus.html",
+      "amazon_search": "Denon DJ Prime 4 G2 Standalone DJ System",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The 2026 flagship standalone for feature density, onboard Stems, and integrated lighting",
+      "outputs": [
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "master",
+          "label": "XLR master"
+        },
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA master"
+        },
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "booth",
+          "label": "Booth XLR (balanced)"
+        },
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "zone",
+          "label": "Zone XLR (balanced)"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "DENPRIME4G2",
+          "url": "https://www.zzounds.com/item--DENPRIME4G2",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($2,599.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Denon+DJ+Prime+4+G2&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Denon+DJ+Prime+4+G2",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Denon+DJ+Prime+4+G2",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "rane-system-one",
+      "category": "controllers",
+      "brand": "RANE",
+      "model": "SYSTEM ONE",
+      "price": 2499,
+      "channels": 2,
+      "software_unlocks": [
+        "Engine DJ 5.0 Standalone",
+        "Serato DJ Pro (Hardware Unlock)"
+      ],
+      "software_support": [
+        "Algoriddim djay Pro (paid subscription; Engine OS 5.2.0+, djay 5.6.9+)"
+      ],
+      "software_notes": "Serato DJ Pro requires Engine DJ 4.6.0+ and Serato DJ Pro 4.0.3+ (includes Serato Pitch 'n Time download card). Algoriddim djay Pro is compatible on supported hosts with a separate paid subscription, Engine OS 5.2.0+ and djay 5.6.9+. VirtualDJ support is anticipated in a future update.",
+      "master_outputs": [
+        "XLR (Balanced)",
+        "RCA (Unbalanced)",
+        "Booth (1/4\" TRS)"
+      ],
+      "headphone_jack": "1/4\" and 3.5mm",
+      "standalone": true,
+      "stems_support": true,
+      "ideal_for": "Open-format DJs, turntablists, and scratch performers requiring standalone motorized platters and onboard Stems rendering",
+      "tagline": "The world's first motorized standalone DJ system with 7.2\" aluminum platters, Engine DJ 5.0, onboard Stems rendering, and Serato DJ Pro unlock.",
+      "image": "assets/img/products/rane-system-one.svg",
+      "slug": "best-standalone-dj-systems.html",
+      "amazon_search": "Rane System One Motorized Standalone DJ System",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The premier standalone system for motorized vinyl feel and open-format performance",
+      "outputs": [
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "master",
+          "label": "XLR master"
+        },
+        {
+          "connector": "rca",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "RCA master"
+        },
+        {
+          "connector": "trs",
+          "channels": 2,
+          "balanced": true,
+          "role": "booth",
+          "label": "Booth 1/4-inch TRS"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "RNESYSTEMONE",
+          "url": "https://www.zzounds.com/item--RNESYSTEMONE",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($2,499.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Rane+System+One+Motorized+DJ&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=RANE+SYSTEM+ONE",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=RANE+SYSTEM+ONE",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "numark-mixtrack-go",
+      "category": "controllers",
+      "brand": "Numark",
+      "model": "MixTrack Go",
+      "price": 99,
+      "channels": 2,
+      "software_unlocks": [
+        "Serato DJ Lite",
+        "Algoriddim djay Pro (Hardware-unlocked features)",
+        "Algoriddim djay (iOS/Android)"
+      ],
+      "mobile_support": "Algoriddim djay on compatible iOS/Android via USB-C or Bluetooth MIDI; Bluetooth disables controller master and headphone audio, requiring mobile-device audio and external 5V/500mA power.",
+      "mobile_app_support": ["djay for iOS/Android"],
+      "mobile_support_source": "https://support.numark.com/en/support/solutions/articles/69000880702-numark-mixtrack-go-frequently-asked-questions",
+      "software_notes": "Algoriddim djay Pro hardware-unlocked features include Neural Mix™ stems, headphone cueing, Instant FX, and Crossfader FX. Advanced features (recording, automix, video mixing, 4 decks) require a paid subscription ($49.99/yr). Serato DJ Pro and VirtualDJ require separate paid licenses. When using Bluetooth MIDI, audio outputs are disabled on the controller (monitor directly from the phone/tablet).",
+      "included_cables": [
+        {
+          "from": "jack35",
+          "to": "rca",
+          "feeds_covered": 2,
+          "label": "1/8\" (3.5 mm) to stereo RCA adapter cable",
+          "note": "Included in the box with MixTrack Go for direct connection to RCA monitors without buying an adapter.",
+          "passive": true
+        }
+      ],
+      "master_outputs": [
+        "3.5mm (1/8\" Stereo Master)"
+      ],
+      "headphone_jack": "3.5mm",
+      "standalone": false,
+      "stems_support": true,
+      "ideal_for": "Ultra-portable travel mixing, budget beginners, and mobile practice with smartphone/tablet Bluetooth MIDI",
+      "tagline": "Ultra-compact 2-deck controller with Stems control, Fade FX, and Bluetooth MIDI at under $100.",
+      "image": "assets/img/products/numark-mixtrack-go.svg",
+      "slug": "best-dj-controllers-for-beginners.html",
+      "amazon_search": "Numark MixTrack Go DJ Controller",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The best ultra-compact sub-$100 travel and mobile practice controller",
+      "outputs": [
+        {
+          "connector": "jack35",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "3.5 mm stereo master"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "NUMMIXTRACKGO",
+          "url": "https://www.zzounds.com/item--NUMMIXTRACKGO",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($99.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Numark+MixTrack+Go+DJ+Controller&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Numark+MixTrack+Go",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Numark+MixTrack+Go",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "numark-party-mix-3",
+      "category": "controllers",
+      "brand": "Numark",
+      "model": "Party Mix III",
+      "price": 149,
+      "channels": 2,
+      "software_unlocks": [
+        "Serato DJ Lite",
+        "Algoriddim djay Pro (Hardware-unlocked features)",
+        "Algoriddim djay (iOS/Android)"
+      ],
+      "mobile_support": "Algoriddim djay on compatible iOS/Android via USB-C or Bluetooth MIDI; Bluetooth disables controller master and headphone audio, requiring mobile-device audio and external 5V/500mA power.",
+      "mobile_app_support": ["djay for iOS/Android"],
+      "mobile_support_source": "https://support.numark.com/en/support/solutions/articles/69000880584-party-mix-iii-frequently-asked-questions",
+      "software_notes": "Includes Serato DJ Lite and Algoriddim djay Pro (hardware-unlocked features: Neural Mix™ stems, headphone cueing, Instant FX, Crossfader FX; recording, video, and automix require paid subscription). Serato DJ Pro and VirtualDJ require paid licenses. When using Bluetooth MIDI, audio outputs are disabled on the controller (monitor directly from the phone/tablet).",
+      "master_outputs": [
+        "3.5mm (1/8\" Stereo Master)"
+      ],
+      "headphone_jack": "3.5mm",
+      "standalone": false,
+      "stems_support": true,
+      "ideal_for": "Beginners wanting an engaging party controller with 8 pads per deck, built-in light show, and Stems control under $150",
+      "tagline": "Engaging beginner controller with 16 performance pads, beat-synced LED light show, Stems, and Bluetooth MIDI.",
+      "image": "assets/img/products/numark-party-mix-3.svg",
+      "slug": "best-dj-controllers-for-beginners.html",
+      "amazon_search": "Numark Party Mix III DJ Controller",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The most fun under-$150 starter controller with 8 pads per deck and built-in lights",
+      "outputs": [
+        {
+          "connector": "jack35",
+          "channels": 2,
+          "balanced": false,
+          "role": "master",
+          "label": "3.5 mm stereo master"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "NUMPARTYMIXIII",
+          "url": "https://www.zzounds.com/item--NUMPARTYMIXIII",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($149.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Numark+Party+Mix+III+DJ+Controller&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Numark+Party+Mix+III",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Numark+Party+Mix+III",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "alphatheta-djm-v5",
+      "category": "controllers",
+      "brand": "AlphaTheta",
+      "model": "DJM-V5",
+      "price": 2199,
+      "channels": 3,
+      "software_unlocks": [
+        "rekordbox Performance (Hardware Unlock)"
+      ],
+      "software_support": [
+        "Serato DJ Pro (separate paid license required)"
+      ],
+      "software_notes": "AlphaTheta explicitly requires a separate Serato DJ Pro license for the DJM-V5. Rekordbox Performance is the hardware-unlocked path.",
+      "master_outputs": [
+        "XLR (Balanced)",
+        "Booth (1/4\" TRS)",
+        "SonicLink 2.4GHz Wireless"
+      ],
+      "headphone_jack": "1/4\" and 3.5mm",
+      "standalone": false,
+      "stems_support": true,
+      "ideal_for": "Club and studio setups requiring compact 3-channel V10-grade sound, 4-band EQ, 6 Send FX, and ultra-low-latency SonicLink wireless monitoring",
+      "tagline": "Next-generation compact 3-channel mixer with 4-band EQ, 6 Send FX, and built-in SonicLink wireless monitoring.",
+      "image": "assets/img/products/alphatheta-djm-v5.svg",
+      "slug": "best-dj-mixers-2026.html",
+      "amazon_search": "AlphaTheta DJM-V5 3-Channel DJ Mixer",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The compact 3-channel club mixer with SonicLink wireless headphone monitoring",
+      "outputs": [
+        {
+          "connector": "xlr",
+          "channels": 2,
+          "balanced": true,
+          "role": "master",
+          "label": "XLR master"
+        },
+        {
+          "connector": "trs",
+          "channels": 2,
+          "balanced": true,
+          "role": "booth",
+          "label": "Booth 1/4-inch TRS"
+        }
+      ],
+      "retailer_destinations": {
+        "zzounds": {
+          "url": "https://www.zzounds.com/prodsearch?q=AlphaTheta+DJM-V5",
+          "status": "search_fallback",
+          "type": "search_fallback",
+          "note": "Search fallback"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=AlphaTheta+DJM-V5+DJ+Mixer&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=AlphaTheta+DJM-V5",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=AlphaTheta+DJM-V5",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "sennheiser-hd25",
+      "category": "headphones",
+      "brand": "Sennheiser",
+      "model": "HD 25",
+      "price": 149,
+      "driver_mm": 38,
+      "impedance_ohm": 70,
+      "jack_type": "3.5mm with screw-on 1/4\" adapter included",
+      "isolation": "Exceptional passive isolation (Split headband)",
+      "ideal_for": "Club booths, festivals, and high-SPL monitoring",
+      "tagline": "The legendary club DJ standard for over 30 years — lightweight, indestructible, modular parts.",
+      "image": "assets/img/products/sennheiser-hd25.svg",
+      "slug": "best-dj-headphones-2026.html",
+      "amazon_search": "Sennheiser HD 25 Professional DJ Headphones",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The booth standard",
+      "product_photo": {
+        "src": "assets/img/products/photos/sennheiser-hd25-commons.jpg",
+        "alt": "Sennheiser HD 25-1 headphones photographed on a light surface",
+        "credit": "Bizzarle / Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Sennheiser_hd-25_headphones.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modification": "Resized to 1920 × 1152."
+      },
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "SENHD25",
+          "url": "https://www.zzounds.com/item--SENHD25",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($149.95)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Sennheiser+HD+25+Headphones&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Sennheiser+HD+25",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Sennheiser+HD+25",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "ath-m50x",
+      "category": "headphones",
+      "brand": "Audio-Technica",
+      "model": "ATH-M50x",
+      "price": 149,
+      "driver_mm": 45,
+      "impedance_ohm": 38,
+      "jack_type": "3.5mm with screw-on 1/4\" adapter and 3 detachable cables",
+      "isolation": "High around-ear acoustic seal",
+      "ideal_for": "DJing, music production, and critical home listening",
+      "tagline": "Deep, tight bass response with 90° swiveling earcups for easy one-ear monitoring.",
+      "image": "assets/img/products/ath-m50x.svg",
+      "slug": "best-dj-headphones-2026.html",
+      "amazon_search": "Audio-Technica ATH-M50x Professional Studio Headphones",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "AUTATHM50X",
+          "url": "https://www.zzounds.com/item--AUTATHM50X",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($149.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Audio-Technica+ATH-M50x+Headphones&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Audio-Technica+ATH-M50x",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Audio-Technica+ATH-M50x",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "ath-m20x",
+      "category": "headphones",
+      "brand": "Audio-Technica",
+      "model": "ATH-M20x",
+      "price": 49,
+      "driver_mm": 40,
+      "impedance_ohm": 47,
+      "jack_type": "3.5mm with snap-on 1/4\" adapter",
+      "isolation": "Good closed-back seal",
+      "ideal_for": "Beginner bedroom practice and tight budgets",
+      "tagline": "Unbeatable entry-level audio clarity and comfortable earcups under $50.",
+      "image": "assets/img/products/ath-m20x.svg",
+      "slug": "best-dj-headphones-under-50.html",
+      "amazon_search": "Audio-Technica ATH-M20x Professional Studio Monitor Headphones",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "AUTATHM20X",
+          "url": "https://www.zzounds.com/item--AUTATHM20X",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($59.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Audio-Technica+ATH-M20x+Headphones&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Audio-Technica+ATH-M20x",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Audio-Technica+ATH-M20x",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "pioneer-hdj-cue1",
+      "category": "headphones",
+      "brand": "Pioneer DJ",
+      "model": "HDJ-CUE1",
+      "price": 59.99,
+      "driver_mm": 40,
+      "impedance_ohm": 32,
+      "jack_type": "3.5mm L-plug (1/4\" adapter not included)",
+      "isolation": "Moderate on-ear isolation",
+      "ideal_for": "Beginner controllers (DDJ-FLX4, FLX2) and practice sets",
+      "tagline": "Punchy low-end tuning with DJ fold mechanism and customizable color accessory packs.",
+      "image": "assets/img/products/pioneer-hdj-cue1.svg",
+      "slug": "best-dj-headphones-under-100-2026.html",
+      "amazon_search": "Pioneer DJ HDJ-CUE1 DJ Headphones",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "PIOHDJCUE1",
+          "url": "https://www.zzounds.com/item--PIOHDJCUE1",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($85.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Pioneer+DJ+HDJ-CUE1+Headphones&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Pioneer+DJ+HDJ-CUE1",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Pioneer+DJ+HDJ-CUE1",
+          "status": "search_fallback"
+        }
+      },
+      "price_basis": "best-dj-headphones-under-100-2026.html lists $59.99; other guides report different estimates. Check current pricing."
+    },
+    {
+      "id": "sony-mdr-7506",
+      "category": "headphones",
+      "brand": "Sony",
+      "model": "MDR-7506",
+      "price": 99,
+      "driver_mm": 40,
+      "impedance_ohm": 63,
+      "jack_type": "3.5mm with screw-on 1/4\" gold UniMatch plug",
+      "isolation": "Reliable studio seal",
+      "ideal_for": "Broadcast, scratch mixing, and clear vocal EQ auditioning",
+      "tagline": "Surgical mid-range detail and durable coiled cable for precise phase listening.",
+      "image": "assets/img/products/sony-mdr-7506.svg",
+      "slug": "best-dj-headphones-2026.html",
+      "amazon_search": "Sony MDR-7506 Professional Large Diaphragm Headphone",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "SNYMDR7506",
+          "url": "https://www.zzounds.com/item--SNYMDR7506",
+          "status": "verified_unavailable",
+          "type": "exact",
+          "sold_as": "unit",
+          "alternative_sku": "SENHD25",
+          "alternative_url": "https://www.zzounds.com/item--SENHD25",
+          "alternative_name": "Sennheiser HD 25",
+          "note": "MDR-7506 discontinued at zZounds; recommend Sennheiser HD 25 or ATH-M50x."
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Sony+MDR-7506+Headphones&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Sony+MDR-7506",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Sony+MDR-7506",
+          "status": "search_fallback"
+        }
+      },
+      "product_photo": {
+        "src": "assets/img/products/photos/sony-mdr-7506-commons.jpg",
+        "alt": "Sony MDR-7506 headphones with coiled cable",
+        "source": "https://commons.wikimedia.org/wiki/File:Sony_MDR-7506_20100706.jpg",
+        "rights_holder": "Ycarppi",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "reuse_evidence": "Commons imageinfo API retrieved 2026-10-30: author Ycarppi released this work into the public domain worldwide; image-search retrieved a Commons 960px thumbnail.",
+        "attribution": "Ycarppi / Wikimedia Commons",
+        "modification": "Commons thumbnail re-encoded as JPEG; metadata stripped; no upscaling.",
+        "status": "verified_usable",
+        "fallback_image": "assets/img/products/sony-mdr-7506.svg"
+      }
+    },
+    {
+      "id": "pioneer-dm40d",
+      "category": "speakers",
+      "brand": "Pioneer DJ",
+      "model": "DM-40D (Pair)",
+      "price": 149,
+      "type": "Active Desktop Monitors (Pair, master + passive)",
+      "inputs": [
+        "RCA (Unbalanced)",
+        "3.5 mm Stereo Mini"
+      ],
+      "included_audio_cable_3_5mm_to_rca": true,
+      "included_cable_source": "https://pioneernz.co.nz/pages/specifications-dm40d",
+      "connection": {
+        "topology": "master_slave",
+        "feeds_per_box": 1,
+        "channels_per_feed": 2,
+        "inputs": [
+          {
+            "connector": "rca",
+            "channels": 2,
+            "balanced": false
+          },
+          {
+            "connector": "jack35",
+            "channels": 2,
+            "balanced": false
+          }
+        ],
+        "note": "The left cabinet holds the amplifier and every input; the right cabinet is passive and plugs into it with the supplied speaker cord. One signal run feeds both cabinets."
+      },
+      "included_cables": [
+        {
+          "from": "jack35",
+          "to": "rca",
+          "feeds_covered": 1,
+          "label": "3.5 mm stereo mini-plug to dual RCA converter cable",
+          "note": "In the box, so a 3.5 mm controller output needs no extra lead.",
+          "passive": true
+        }
+      ],
+      "speaker_units": 2,
+      "box_label": "pair",
+      "pack_note": "Sold as one pair in one box. The left cabinet is the powered master with every input; the right cabinet is passive and connects with the supplied speaker cord. One cable run feeds both.",
+      "driver_size": "4-inch fiberglass woofer",
+      "sound_modes": "DJ / Production switchable DSP switch",
+      "ideal_for": "Bedroom DJ desks and direct RCA controller pairing",
+      "tagline": "Front-loaded bass reflex with a DSP switch between punchy DJ mode and flat Production mode.",
+      "image": "assets/img/products/pioneer-dm40d.svg",
+      "slug": "best-dj-monitor-speakers.html",
+      "amazon_search": "Pioneer DJ DM-40D 4-inch Desktop Monitor Speaker Pair",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The default bedroom monitor pair",
+      "price_basis": "Pioneer DJ DM-40D pair, US retail estimate checked 2026-10-27.",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "PIODM40D",
+          "url": "https://www.zzounds.com/item--PIODM40D",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "pair",
+          "requires_pair_qty": false,
+          "quantity_note": "Sold as complete pair in one retail box (active left + passive right).",
+          "note": "Active product listing ($179.00 / pair)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Pioneer+DJ+DM-40D+Pair&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Pioneer+DJ+DM-40D",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Pioneer+DJ+DM-40D",
+          "status": "search_fallback"
+        }
+      },
+      "roles_supported": [
+        "dj_monitor"
+      ]
+    },
+    {
+      "id": "pioneer-dm50d",
+      "category": "speakers",
+      "brand": "Pioneer DJ",
+      "model": "DM-50D (Pair)",
+      "price": 199,
+      "type": "Active Desktop Monitors (Pair, master + passive)",
+      "inputs": [
+        "1/4\" TRS (Balanced)",
+        "RCA (Unbalanced)",
+        "3.5 mm Stereo Mini"
+      ],
+      "connection": {
+        "topology": "master_slave",
+        "feeds_per_box": 1,
+        "channels_per_feed": 2,
+        "inputs": [
+          {
+            "connector": "trs",
+            "channels": 2,
+            "balanced": true
+          },
+          {
+            "connector": "rca",
+            "channels": 2,
+            "balanced": false
+          },
+          {
+            "connector": "jack35",
+            "channels": 2,
+            "balanced": false
+          }
+        ],
+        "note": "The left cabinet holds the amplifier and every input; the right cabinet is passive and plugs into it with the supplied speaker cord. One signal run feeds both cabinets, even though the pair is stereo."
+      },
+      "included_cables": [
+        {
+          "from": "jack35",
+          "to": "rca",
+          "feeds_covered": 1,
+          "label": "3.5 mm stereo mini-plug to dual RCA converter cable",
+          "note": "In the box, so a 3.5 mm controller output needs no extra lead.",
+          "passive": true
+        }
+      ],
+      "speaker_units": 2,
+      "box_label": "pair",
+      "pack_note": "Sold as one pair in one box. The left cabinet is the powered master with every input; the right cabinet is passive and connects with the supplied speaker cord. One cable run feeds both.",
+      "driver_size": "5-inch fiberglass woofer",
+      "sound_modes": "DJ / Production switchable DSP switch",
+      "ideal_for": "Home studios that want RCA, 3.5 mm and balanced 1/4-inch TRS inputs on one desk pair",
+      "tagline": "Class D amplifier power with a balanced 1/4-inch TRS input alongside RCA and 3.5 mm on the master cabinet.",
+      "image": "assets/img/products/pioneer-dm50d.svg",
+      "slug": "best-dj-monitor-speakers.html",
+      "amazon_search": "Pioneer DJ DM-50D 5-inch Desktop Monitor Speaker Pair",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "price_basis": "Pioneer DJ DM-50D pair, US retail estimate checked 2026-10-27.",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "PIODM50D",
+          "url": "https://www.zzounds.com/item--PIODM50D",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "pair",
+          "requires_pair_qty": false,
+          "quantity_note": "Sold as complete pair in one retail box (active left + passive right).",
+          "note": "Active product listing ($199.00 / pair)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Pioneer+DJ+DM-50D+Pair&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Pioneer+DJ+DM-50D",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Pioneer+DJ+DM-50D",
+          "status": "search_fallback"
+        }
+      },
+      "roles_supported": [
+        "dj_monitor"
+      ]
+    },
+    {
+      "id": "krk-rokit-5-g4",
+      "category": "speakers",
+      "brand": "KRK",
+      "model": "ROKIT 5 G4",
+      "price": 169,
+      "type": "Active Studio Monitor (Single Cabinet)",
+      "inputs": [
+        "Combo XLR / 1/4\" TRS (Balanced)"
+      ],
+      "connection": {
+        "topology": "independent",
+        "feeds_per_box": 1,
+        "channels_per_feed": 1,
+        "inputs": [
+          {
+            "connector": "combo_xlr_trs",
+            "channels": 1,
+            "balanced": true
+          }
+        ],
+        "note": "One powered cabinet with a single balanced combo input and no RCA socket. A stereo pair is two separate purchases, two power sockets and two signal cables."
+      },
+      "included_cables": [],
+      "speaker_units": 1,
+      "box_label": "single cabinet (retail ~$169 ea)",
+      "pack_note": "Sold as one cabinet at retail (~$169 ea). A stereo pair requires purchasing two units (pair total $338). Note: Generation 4 is discontinued at zZounds; Gen 5 is the active replacement at $199 each.",
+      "driver_size": "5.25-inch Kevlar aramid woofer, 1-inch Kevlar dome tweeter",
+      "amplifier": "55 W bi-amped Class-D (35 W low frequency, 20 W high frequency)",
+      "frequency_response": "43 Hz – 40 kHz",
+      "max_spl": "104 dB",
+      "sound_modes": "Onboard LCD DSP: room-tuning EQ, input sensitivity, standby",
+      "ideal_for": "Electronic music production that wants weight in the low end plus room tuning",
+      "tagline": "The G4 ROKIT is a single powered cabinet with an LCD-controlled DSP, a Kevlar woofer and one combo XLR / 1/4-inch input. No RCA.",
+      "image": "assets/img/products/krk-rokit-5-g4.svg",
+      "slug": "best-studio-monitors.html",
+      "amazon_search": "KRK ROKIT 5 G4 studio monitor single",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "price_basis": "KRK Systems list estimate. Single cabinets retail ~$169.99–$179.99 each; at the $169 planning estimate, two units total $338. Generation 4 is discontinued at zZounds; Gen 5 is the active replacement.",
+      "price_source": "https://www.krkmusic.com/collections/rokit-series-g4-powered-studio-monitors",
+      "spec_source": "https://www.krkmusic.com/products/rokit-5-generation-4-powered-studio-monitor-black",
+      "id_note": "ROKIT 5 G4 only. It is not the KRK Classic 5: the Classic has RCA, TRS and XLR jacks, a 50 W Class A/B amplifier and a glass-aramid woofer. Those are separate catalog entries.",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "KRKRP5G4",
+          "url": "https://www.zzounds.com/item--KRKRP5G4",
+          "status": "verified_unavailable",
+          "type": "exact",
+          "sold_as": "unit",
+          "requires_pair_qty": true,
+          "alternative_sku": "KRKRP5G5NA",
+          "alternative_url": "https://www.zzounds.com/item--KRKRP5G5NA",
+          "alternative_name": "KRK RP5G5 Rokit 5 Gen 5",
+          "quantity_note": "Generation 4 discontinued at zZounds; Gen 5 is active. Sold individually; need 2 for stereo pair.",
+          "note": "Gen 4 discontinued at zZounds; Gen 5 is the active replacement."
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=KRK+ROKIT+5+G4+Studio+Monitor&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=KRK+ROKIT+5+G4",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=KRK+ROKIT+5+G4",
+          "status": "search_fallback"
+        }
+      },
+      "roles_supported": [
+        "dj_monitor"
+      ]
+    },
+    {
+      "id": "krk-classic-5-pair",
+      "category": "speakers",
+      "brand": "KRK",
+      "model": "Classic 5 (Pair, Monitor Pack)",
+      "price": 299,
+      "type": "Active Studio Monitors (Pair, two powered cabinets)",
+      "inputs": [
+        "XLR (Balanced)",
+        "1/4\" TRS (Balanced)",
+        "RCA (Unbalanced)"
+      ],
+      "connection": {
+        "topology": "independent",
+        "feeds_per_box": 2,
+        "channels_per_feed": 1,
+        "inputs": [
+          {
+            "connector": "xlr",
+            "channels": 1,
+            "balanced": true
+          },
+          {
+            "connector": "trs",
+            "channels": 1,
+            "balanced": true
+          },
+          {
+            "connector": "rca",
+            "channels": 1,
+            "balanced": false
+          }
+        ],
+        "note": "Two independently powered cabinets, each with its own XLR, TRS and RCA input and its own power socket. Each cabinet needs its own signal cable, or one dual lead whose two plugs reach both."
+      },
+      "included_cables": [
+        {
+          "from": "xlr",
+          "to": "xlr",
+          "feeds_covered": 2,
+          "label": "two 10 ft XLR-M to XLR-F cables",
+          "note": "In the monitor pack, so an XLR-out controller needs no extra cable.",
+          "passive": true
+        }
+      ],
+      "included_accessories": [
+        "Two split-foam wedge isolation pads",
+        "Two AC power cables"
+      ],
+      "speaker_units": 2,
+      "box_label": "pair",
+      "pack_note": "Sold as one monitor pack containing two powered cabinets, two 10 ft XLR cables and two isolation pads. Each cabinet still needs its own power socket and its own signal feed.",
+      "driver_size": "5-inch glass-aramid woofer, 1-inch textile soft-dome tweeter",
+      "amplifier": "50 W bi-amped Class A/B (30 W low frequency, 20 W high frequency)",
+      "frequency_response": "46 Hz – 34.5 kHz (-10 dB)",
+      "max_spl": "101 dB",
+      "sound_modes": "Volume, low-frequency and high-frequency trim controls, built-in limiter",
+      "ideal_for": "Budget studio monitoring with the widest choice of input sockets",
+      "tagline": "The Classic 5 revives the older ROKIT sound: glass-aramid woofer, Class A/B amplifier, and XLR, TRS and RCA sockets on every cabinet.",
+      "image": "assets/img/products/krk-classic-5.svg",
+      "slug": "best-studio-monitors.html",
+      "amazon_search": "KRK Classic 5 studio monitor pair",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "price_basis": "KRK CL5G3PK1-NA monitor pack (two Classic 5 monitors, two XLR cables, two isolation pads) at $299 US retail, checked 2026-10-27.",
+      "spec_source": "https://www.bhphotovideo.com/c/product/1795088-REG/krk_cl5g3pk1_na_classic_5_studio_monitor.html",
+      "id_note": "Classic 5 only. It is a different product line from the ROKIT 5 G4: glass-aramid woofer, 50 W Class A/B, and RCA sockets the G4 does not have.",
+      "retailer_destinations": {
+        "zzounds": {
+          "url": "https://www.zzounds.com/prodsearch?q=KRK+Classic+5",
+          "status": "search_fallback",
+          "type": "search_fallback",
+          "sold_as": "pair",
+          "quantity_note": "Monitor pack containing 2 powered cabinets.",
+          "note": "Search fallback"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=KRK+Classic+5+Studio+Monitors+Pair&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=KRK+Classic+5",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=KRK+Classic+5",
+          "status": "search_fallback"
+        }
+      },
+      "roles_supported": [
+        "dj_monitor"
+      ]
+    },
+    {
+      "id": "yamaha-hs5",
+      "category": "speakers",
+      "brand": "Yamaha",
+      "model": "HS5 (Pair)",
+      "price": 398,
+      "type": "Bi-Amplified Studio Monitors (Pair, two powered cabinets)",
+      "inputs": [
+        "XLR3-31 (Balanced)",
+        "1/4\" TRS (Balanced)"
+      ],
+      "connection": {
+        "topology": "independent",
+        "feeds_per_box": 2,
+        "channels_per_feed": 1,
+        "inputs": [
+          {
+            "connector": "xlr",
+            "channels": 1,
+            "balanced": true
+          },
+          {
+            "connector": "trs",
+            "channels": 1,
+            "balanced": true
+          }
+        ],
+        "note": "Two independently powered cabinets with balanced XLR and 1/4-inch TRS inputs and no RCA socket. Each cabinet needs its own signal cable and its own power socket."
+      },
+      "included_cables": [],
+      "speaker_units": 2,
+      "box_label": "pair",
+      "pack_note": "Priced here as two cabinets at about $199 each. Every HS5 is sold and powered on its own: one signal cable per cabinet plus one power socket each. There is no RCA input, so an RCA-only controller needs a dual RCA to dual 1/4-inch lead (one plug into each cabinet) or a balanced path.",
+      "driver_size": "5-inch white cone woofer",
+      "amplifier": "70 W bi-amped (45 W low frequency, 25 W high frequency)",
+      "frequency_response": "54 Hz – 30 kHz (-10 dB)",
+      "max_spl": "up to 108 dB",
+      "sound_modes": "Room Control and High Trim switches",
+      "ideal_for": "Serious music production and ultra-accurate mix balance",
+      "tagline": "White-cone monitors with an unhyped response, balanced XLR and TRS inputs, and no unbalanced RCA socket.",
+      "image": "assets/img/products/yamaha-hs5.svg",
+      "slug": "best-studio-monitors.html",
+      "amazon_search": "Yamaha HS5 Powered Studio Monitor Pair",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "price_basis": "Yamaha HS5 at $199.99 each (two-$399.98 pair pricing), checked 2026-10-27; sold per monitor.",
+      "spec_source": "https://usa.yamaha.com/products/proaudio/speakers/hs_series/specs.html",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "YAMHS5",
+          "url": "https://www.zzounds.com/item--YAMHS5",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "requires_pair_qty": true,
+          "quantity_note": "Sold individually at retailers (MPN: HS5, ~$199 each). Need 2 units for stereo pair ($398 total).",
+          "note": "Active product listing; sold singly"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Yamaha+HS5+Powered+Studio+Monitor+Pair&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Yamaha+HS5",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Yamaha+HS5",
+          "status": "search_fallback"
+        }
+      },
+      "roles_supported": [
+        "dj_monitor"
+      ]
+    },
+    {
+      "id": "jbl-eon-715",
+      "category": "speakers",
+      "brand": "JBL Professional",
+      "model": "EON715 15\" (Single)",
+      "price": 599,
+      "type": "Powered PA Cabinet (single, 1300 W peak / 650 W RMS)",
+      "inputs": [
+        "2 x Combo XLR / 1/4\" (Mic/Line, balanced or unbalanced)",
+        "Bluetooth 5.0 streaming"
+      ],
+      "connection": {
+        "topology": "independent",
+        "feeds_per_box": 1,
+        "channels_per_feed": 1,
+        "inputs": [
+          {
+            "connector": "combo_xlr_trs",
+            "channels": 1,
+            "balanced": true
+          }
+        ],
+        "note": "One powered cabinet with two mono combo inputs and an XLR thru. Each cabinet needs its own signal feed and power socket; two cabinets are needed for a stereo spread."
+      },
+      "included_cables": [],
+      "speaker_units": 1,
+      "box_label": "single cabinet",
+      "pack_note": "Sold as one cabinet. Each EON715 needs its own signal feed, its own power socket and a stand or pole if it is to be heard over a room. Two cabinets are needed for stereo.",
+      "driver_size": "15-inch ferrite woofer, 1-inch compression driver",
+      "sound_modes": "dbx DSP with presets, 8-band parametric EQ and feedback suppression (JBL Pro Connect app)",
+      "frequency_response": "45 Hz – 20 kHz (-10 dB)",
+      "max_spl": "128 dB peak",
+      "dispersion": "90° x 60°",
+      "ideal_for": "Mobile wedding DJs, house parties, and medium venue live sound",
+      "tagline": "A 15-inch powered PA cabinet with two combo inputs, an XLR thru and Bluetooth, at 1300 W peak / 650 W RMS.",
+      "image": "assets/img/products/jbl-eon715.svg",
+      "slug": "festival-dj-gear-checklist.html",
+      "amazon_search": "JBL EON715 15-inch Powered PA Speaker",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "price_basis": "JBL EON715 single cabinet at $599 US retail, checked 2026-10-27; existing catalog benchmark, not a current quote.",
+      "spec_source": "https://jblpro.com/en-US/products/jbl-eon715",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "JBLEON715",
+          "url": "https://www.zzounds.com/item--JBLEON715",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "requires_pair_qty": false,
+          "quantity_note": "Sold as single powered PA cabinet.",
+          "note": "Active product listing ($599.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=JBL+EON715+Powered+PA+Speaker&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=JBL+EON715",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=JBL+EON715",
+          "status": "search_fallback"
+        }
+      },
+      "roles_supported": [
+        "crowd_pa"
+      ]
+    },
+    {
+      "id": "qsc-k10-2",
+      "category": "speakers",
+      "brand": "QSC",
+      "model": "K10.2 10\" (Single)",
+      "price": 899,
+      "type": "Powered PA Loudspeaker (single, 2000 W peak Class D)",
+      "inputs": [
+        "2 x Combo XLR / 1/4\" (Mic/Line/Hi-Z, balanced)",
+        "1 x 3.5 mm TRS stereo mini-jack"
+      ],
+      "connection": {
+        "topology": "independent",
+        "feeds_per_box": 1,
+        "channels_per_feed": 1,
+        "inputs": [
+          {
+            "connector": "combo_xlr_trs",
+            "channels": 1,
+            "balanced": true
+          }
+        ],
+        "note": "Premium 2000W Class-D powered PA loudspeaker with DMT acoustic directivity and multi-function DSP display. Sold individually; two units needed for stereo dancefloor sound."
+      },
+      "included_cables": [],
+      "speaker_units": 1,
+      "box_label": "single cabinet",
+      "pack_note": "Sold individually (1 cabinet). 2000W Class-D powered loudspeaker with multi-function digital display. 2 units required for stereo crowd array.",
+      "driver_size": "10-inch cone transducer, 1.4-inch titanium compression driver",
+      "sound_modes": "Factory DSP voicings (Dance, Live, Stage Monitor, Vocal Boost) and savable user presets",
+      "frequency_response": "50 Hz – 20 kHz (-10 dB)",
+      "max_spl": "130 dB peak",
+      "dispersion": "90° axisymmetric",
+      "ideal_for": "High-end mobile wedding DJs, corporate events, and demanding live music sound reinforcement",
+      "tagline": "A premium 2000-watt Class-D powered PA cabinet with multi-function display and DMT acoustic coverage.",
+      "image": "assets/img/products/qsc-k10-2-outline.svg",
+      "slug": "festival-dj-gear-checklist.html",
+      "amazon_search": "QSC K10.2 Powered Loudspeaker",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "price_basis": "QSC K10.2 single cabinet at $899 US retail, checked 2026-10-27.",
+      "spec_source": "https://www.qsc.com/live-sound/products/loudspeakers/powered-loudspeakers/k2-series/k102/",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "QSCK102",
+          "url": "https://www.zzounds.com/item--QSCK102",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "requires_pair_qty": false,
+          "quantity_note": "Sold as single powered PA cabinet.",
+          "note": "Active product listing ($899.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=QSC+K10.2+Powered+Loudspeaker&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=QSC+K10.2",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=QSC+K10.2",
+          "status": "search_fallback"
+        }
+      },
+      "roles_supported": [
+        "crowd_pa"
+      ]
+    },
+    {
+      "id": "electro-voice-zlx-12bt",
+      "category": "speakers",
+      "brand": "Electro-Voice",
+      "model": "ZLX-12BT 12\" (Single)",
+      "price": 499,
+      "type": "Powered PA Loudspeaker (single, 1000 W Class D / QuickSmartDSP)",
+      "inputs": [
+        "2 x Combo XLR / 1/4\" (Mic/Line, balanced)",
+        "1 x 3.5 mm Aux input",
+        "Bluetooth wireless audio streaming"
+      ],
+      "connection": {
+        "topology": "independent",
+        "feeds_per_box": 1,
+        "channels_per_feed": 1,
+        "inputs": [
+          {
+            "connector": "combo_xlr_trs",
+            "channels": 1,
+            "balanced": true
+          }
+        ],
+        "note": "1000W Class-D powered PA speaker with QuickSmartDSP and Bluetooth audio. Sold individually; two units needed for stereo live performance."
+      },
+      "included_cables": [],
+      "speaker_units": 1,
+      "box_label": "single cabinet",
+      "pack_note": "Sold individually (1 cabinet). 1000W Class-D powered loudspeaker with Bluetooth wireless audio streaming. Order 2 units for stereo live sound.",
+      "driver_size": "12-inch EVS-12K woofer, 1.5-inch DH-1K titanium compression driver",
+      "sound_modes": "QuickSmartDSP LCD display with single-knob presets (Music, Live, Speech, Club) and visual metering",
+      "frequency_response": "50 Hz – 20 kHz (-10 dB)",
+      "max_spl": "126 dB peak",
+      "dispersion": "90° x 60°",
+      "ideal_for": "Mobile DJs, parties, bars, and compact live performances",
+      "tagline": "A workhorse 1000-watt 12-inch powered PA loudspeaker with QuickSmartDSP and Bluetooth streaming.",
+      "image": "assets/img/products/neutral-pa-outline.svg",
+      "slug": "festival-dj-gear-checklist.html",
+      "amazon_search": "Electro-Voice ZLX-12BT 12-inch Powered Speaker",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "price_basis": "Electro-Voice ZLX-12BT single cabinet at $499 US retail, checked 2026-10-27.",
+      "spec_source": "https://electrovoice.com/product/zlx-12bt-12-powered-loudspeaker-with-bluetooth/",
+      "retailer_destinations": {
+        "zzounds": {
+          "url": "https://www.zzounds.com/prodsearch?q=Electro-Voice+ZLX-12BT",
+          "status": "verified_search",
+          "type": "search",
+          "sold_as": "single",
+          "requires_pair_qty": false,
+          "quantity_note": "Sold as single powered PA cabinet.",
+          "note": "Search fallback ($499.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Electro-Voice+ZLX-12BT+Powered+Speaker&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Electro-Voice+ZLX-12BT",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Electro-Voice+ZLX-12BT",
+          "status": "search_fallback"
+        }
+      },
+      "roles_supported": [
+        "crowd_pa"
+      ]
+    },
+    {
+      "id": "macbook-air-m2",
+      "category": "laptops",
+      "brand": "Apple",
+      "model": "MacBook Air 13\" (M2/M3, 16GB RAM)",
+      "price": 999,
+      "os": "macOS Sequoia",
+      "audio_subsystem": "Apple CoreAudio (Plug-and-play zero latency drivers)",
+      "ports": "2x Thunderbolt / USB-C, MagSafe 3, 3.5mm Headphone",
+      "ideal_for": "The rock-solid club and bedroom DJ standard",
+      "tagline": "Fanless silent operation, 18-hour battery life, and flawless low-latency CoreAudio stability.",
+      "image": "assets/img/products/macbook-air-dj.svg",
+      "slug": "best-dj-laptop-2026.html",
+      "amazon_search": "Apple MacBook Air 13 M2 16GB",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Apple+MacBook+Air+13+16GB+RAM&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "zzounds": {
+          "url": "https://www.zzounds.com/prodsearch?q=Apple+MacBook+Air",
+          "status": "search_fallback",
+          "type": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Apple+MacBook+Air",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Apple+MacBook+Air",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "existing-computer-host",
+      "category": "laptops",
+      "brand": "Existing device",
+      "model": "Compatible computer (already owned)",
+      "price": 0,
+    "no_purchase": true,
+      "host_type": "computer",
+      "ideal_for": "A computer you already own that meets the selected DJ app and controller requirements.",
+      "tagline": "Represents a compatible Mac or Windows computer already in your home. Confirm its OS, DJ app, performance and connection requirements; a new computer or paid software is not included.",
+      "image": "assets/img/products/windows-dj-laptop.svg",
+      "image_alt": "Illustrative laptop schematic; not a specific computer",
+      "image_type": "illustrative_vector",
+      "price_basis": "Use only for a compatible computer you already own; this is not a new-computer or software price.",
+      "provenance": "Original Offbeat interface illustration (2026)",
+      "license": "Original Offbeat vector artwork"
+    },
+    {
+      "id": "windows-dj-laptop",
+      "category": "laptops",
+      "brand": "Dell / Lenovo",
+      "model": "Core i7 DJ Laptop (16GB RAM, 512GB SSD)",
+      "price": 699,
+      "os": "Windows 11 (64-bit)",
+      "audio_subsystem": "ASIO / WASAPI Dedicated Sound Drivers",
+      "ports": "USB-A 3.2, USB-C, HDMI, 3.5mm Audio",
+      "ideal_for": "Affordable dual-purpose DJing, gaming, and production",
+      "tagline": "High performance-to-cost ratio with native USB-A ports for legacy DJ equipment.",
+      "image": "assets/img/products/windows-dj-laptop.svg",
+      "slug": "best-dj-laptop-2026.html",
+      "amazon_search": "Intel Core i7 16GB RAM Laptop",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Dell+Lenovo+Laptop+Core+i7+16GB+RAM&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "zzounds": {
+          "url": "https://www.zzounds.com/prodsearch?q=DJ+laptop",
+          "status": "search_fallback",
+          "type": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=DJ+Laptop",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=DJ+Laptop",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "existing-mobile-app-device",
+      "category": "laptops",
+      "brand": "Existing mobile device",
+      "model": "Compatible phone / tablet (already owned)",
+      "price": 0,
+      "no_purchase": true,
+      "price_basis": "Use only for a compatible device you already own; a new device, app plan, adapters and power supply are not priced here.",
+      "os": "Supported iOS / iPadOS or Android version; varies by controller and app",
+      "audio_subsystem": "Use the controller audio interface or supported wireless mode",
+      "ports": "USB-C / Lightning / Bluetooth; exact connection and power vary",
+      "host_type": "mobile",
+      "ideal_for": "Controllers with manufacturer-documented mobile app support",
+      "tagline": "A phone or tablet can host DJ software only when the exact controller, app and OS are supported. Select this only if you already own a compatible device; check connection and power requirements.",
+      "image": "assets/img/products/mobile-dj-host.svg",
+      "image_alt": "Illustrative phone and tablet host icon; not a specific device",
+      "image_type": "illustrative_vector",
+      "provenance": "Original Offbeat interface illustration (2026)",
+      "license": "Original Offbeat vector artwork"
+    },
+    {
+      "id": "existing-mobile-device",
+      "category": "laptops",
+      "brand": "Existing Device (Not Sold)",
+      "model": "Your existing phone / tablet (verify app)",
+      "price": 0,
+      "no_purchase": true,
+      "host_type": "mobile",
+      "os": "Supported iOS/Android version; verify the selected controller and mobile app",
+      "audio_subsystem": "USB and Bluetooth audio paths vary by controller; Bluetooth MIDI may disable controller audio outputs",
+      "ports": "Controller-specific USB, Bluetooth and external power requirements must be checked",
+      "ideal_for": "Supported mobile DJ controllers when a compatible phone or tablet is already owned",
+      "tagline": "Already-owned device only. Verify the selected controller, app, OS, USB/Bluetooth audio route and power requirements before buying.",
+      "image": "assets/img/products/mobile-rekordbox-host.svg",
+      "slug": "beginner-dj-setup-guide-2026.html",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026); Pioneer DJ DDJ-FLX4 official setup",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic"
+    },
+    {
+      "id": "standalone-usb-only",
+      "category": "laptops",
+      "brand": "No Laptop Required",
+      "model": "Standalone Mode (USB Thumb Drive Only)",
+      "price": 0,
+    "no_purchase": true,
+      "os": "Embedded Engine OS / AlphaTheta Firmware",
+      "audio_subsystem": "Direct Onboard Hardware DAC",
+      "ports": "USB Flash Drive / SD Card",
+      "ideal_for": "DJs with Standalone hardware (Prime 4+, Prime GO, XDJ) who perform laptop-free",
+      "tagline": "Zero laptop crashes, zero screen glare. Export tracks in rekordbox/Engine DJ and play straight from USB.",
+      "image": "assets/img/products/generic-usb-drive.svg",
+      "slug": "best-standalone-dj-systems.html",
+        "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic"
+    },
+    {
+      "id": "cable-rca-rca",
+      "category": "cables",
+      "brand": "Cable Matters",
+      "model": "Gold-Plated Dual RCA to Dual RCA (6 ft)",
+      "price": 12,
+      "connector_a": "2x Male RCA (Red/White)",
+      "connector_b": "2x Male RCA (Red/White)",
+      "shielding": "Double shielded OFC braided wire",
+      "ideal_for": "RCA master output to a desktop pair with RCA inputs (Pioneer DM-40D / DM-50D) or two monitors whose RCA inputs each take one channel",
+      "tagline": "One dual RCA lead carries left and right: both plugs into one stereo input pair, or one plug into each of two separately powered monitors.",
+      "image": "assets/img/products/cables-pro-audio.svg",
+      "slug": "how-to-connect-dj-controller-to-speakers.html",
+      "amazon_search": "Dual RCA to Dual RCA Audio Cable 6ft",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The cable most bedroom rigs need",
+      "cable": {
+        "a": "rca",
+        "b": "rca",
+        "channels": 2,
+        "a_plugs": 2,
+        "b_plugs": 2,
+        "balanced": false,
+        "pack_of": 1
+      },
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Cable+Matters+Dual+RCA+to+Dual+RCA+6ft&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "zzounds": {
+          "url": "https://www.zzounds.com/prodsearch?q=dual+rca+cable",
+          "status": "search_fallback",
+          "type": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Dual+RCA+Cable",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Dual+RCA+Cable",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "cable-rca-trs",
+      "category": "cables",
+      "brand": "Hosa",
+      "model": "Dual RCA to Dual 1/4\" TS Cable (6 ft)",
+      "price": 15,
+      "connector_a": "2x Male RCA",
+      "connector_b": "2x 1/4\" TS Mono Jacks",
+      "shielding": "Oxygen-Free Copper (OFC) conductors",
+      "ideal_for": "RCA master output to monitors with 1/4-inch inputs (Yamaha HS5, KRK, JBL EON combo jacks): one TS plug per cabinet",
+      "tagline": "Splits an unbalanced RCA pair into two 1/4-inch TS plugs. It fits TRS and combo jacks but does not make the signal balanced.",
+      "image": "assets/img/products/cable-rca-trs.svg",
+      "slug": "how-to-connect-dj-controller-to-speakers.html",
+      "amazon_search": "Hosa Dual RCA to Dual 1/4 TS Cable 6ft",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "cable": {
+        "a": "rca",
+        "b": "ts",
+        "channels": 2,
+        "a_plugs": 2,
+        "b_plugs": 2,
+        "balanced": false,
+        "pack_of": 1
+      },
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "HOSCPR20",
+          "url": "https://www.zzounds.com/item--HOSCPR20",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Hosa Stereo RCA to Two Mono 1/4\" TS Cable ($9.99)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Hosa+Dual+RCA+to+Dual+1%2F4+TS+Cable+CPR-202&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Hosa+Dual+RCA+to+Dual+1%2F4+TS",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Hosa+CPR-202",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "cable-xlr-xlr",
+      "category": "cables",
+      "brand": "Cable Creation",
+      "model": "Balanced XLR Male to XLR Female (Pair, 10 ft)",
+      "price": 28,
+      "connector_a": "2x Male XLR 3-pin",
+      "connector_b": "2x Female XLR 3-pin",
+      "shielding": "Balanced differential noise-cancelling braided shield",
+      "ideal_for": "Connecting pro controllers (FLX10, Prime 4+, Rane Four) to studio monitors or PA club systems",
+      "tagline": "Two balanced XLR leads: one per independently powered cabinet, for the quietest long runs.",
+      "image": "assets/img/products/cable-xlr-xlr.svg",
+      "slug": "how-to-connect-dj-controller-to-speakers.html",
+      "amazon_search": "Balanced XLR Cable Pair 10ft",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "cable": {
+        "a": "xlr",
+        "b": "xlr",
+        "channels": 2,
+        "a_plugs": 2,
+        "b_plugs": 2,
+        "balanced": true,
+        "pack_of": 2
+      },
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=CableCreation+Balanced+XLR+Male+to+Female+Pair+10ft&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "zzounds": {
+          "sku": "PGHPHM",
+          "url": "https://www.zzounds.com/item--PGHPHM",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Pig Hog XLR Cable (Single cable; need 2 for stereo pair)"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=XLR+Microphone+Cable+Pair",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Balanced+XLR+Cable+Pair",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "adapter-headphone-jack",
+      "category": "cables",
+      "brand": "UGREEN",
+      "model": "Gold-Plated 3.5mm to 1/4\" Headphone Adapter (2-Pack)",
+      "price": 8,
+      "connector_a": "3.5mm (1/8\") Female",
+      "connector_b": "6.35mm (1/4\") Male TRS",
+      "shielding": "Solid brass gold-plated",
+      "ideal_for": "Plugging consumer 3.5mm headphones into pro mixers and club CDJ setups",
+      "tagline": "Never get stuck in a club booth with the wrong headphone jack size.",
+      "image": "assets/img/products/headphone-adapter.svg",
+      "slug": "dj-equipment-checklist.html",
+      "amazon_search": "UGREEN 3.5mm to 1/4 inch audio adapter",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=UGREEN+3.5mm+to+1%2F4+Headphone+Adapter&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "zzounds": {
+          "url": "https://www.zzounds.com/prodsearch?q=headphone+adapter+3.5mm+to+1%2F4",
+          "status": "search_fallback",
+          "type": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=1%2F8+to+1%2F4+headphone+adapter",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=headphone+adapter+3.5mm+to+1%2F4",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "cable-aux-rca-allowance",
+      "category": "cables",
+      "brand": "Estimated accessory",
+      "model": "3.5 mm stereo mini-jack to dual RCA cable (allowance)",
+      "price": 15,
+      "estimate_only": true,
+      "price_basis": "Planning allowance of $15 for a 3.5 mm stereo mini-jack to dual RCA cable, checked 2026-10-25. This is a budget allowance, not a verified product listing.",
+      "estimate_note": "Offbeat does not recommend a single retailer SKU for this lead: the correct cable depends on whether your speakers take dual RCA, a 3.5 mm input or a combo jack. Budget about $15 and confirm the connector at both ends.",
+      "connector_a": "3.5 mm stereo mini-jack (male)",
+      "connector_b": "2x RCA (male) — confirm your speaker input before buying",
+      "ideal_for": "Controllers with a 3.5 mm master output (DDJ-FLX2) feeding a pair with RCA inputs, or two monitors that each take one RCA channel",
+      "tagline": "A budget allowance for the lead a 3.5 mm master output needs. Many desktop pairs already include one — check the box before buying, and confirm the connector at both ends.",
+      "image": "assets/img/products/allowance-jack35-rca.svg",
+      "image_type": "illustrative_vector",
+      "no_retailer_link": true,
+      "provenance": "Offbeat planning allowance (2026)",
+      "license": "Original Offbeat planning data",
+      "cable": {
+        "a": "jack35",
+        "b": "rca",
+        "channels": 2,
+        "a_plugs": 1,
+        "b_plugs": 2,
+        "balanced": false,
+        "pack_of": 1
+      }
+    },
+    {
+      "id": "laptop-stand-pyle",
+      "category": "stands",
+      "brand": "Pyle Pro",
+      "model": "Heavy-Duty Adjustable DJ Laptop Stand",
+      "price": 29,
+      "material": "Powder-coated steel with anti-slip prongs",
+      "height_adjust": "4 height settings (7.9\" to 14.5\")",
+      "ideal_for": "Elevating laptops above DJ controllers to save table space",
+      "tagline": "Elevates your laptop directly above your controller platters for ergonomic posture and screen visibility.",
+      "image": "assets/img/products/pyle-laptop-stand.svg",
+      "slug": "best-dj-stands-accessories.html",
+      "amazon_search": "Pyle Pro DJ Laptop Stand Heavy Duty",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Pyle+Pro+Heavy-Duty+Adjustable+DJ+Laptop+Stand&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "zzounds": {
+          "url": "https://www.zzounds.com/prodsearch?q=dj+laptop+stand",
+          "status": "search_fallback",
+          "type": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=DJ+Laptop+Stand",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=DJ+Laptop+Stand",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "generic-desktop-riser",
+      "category": "stands",
+      "brand": "Planning Allowance",
+      "model": "Tabletop DJ Gear Riser",
+      "price": 25,
+      "estimate_only": true,
+      "type": "Fixed Tabletop Riser (Generic Planning Allowance)",
+      "ideal_for": "Elevating compact controllers or audio gear flush with mixer height",
+      "tagline": "Generic planning component for raising gear to ergonomic performance height.",
+      "image": "assets/img/products/generic-desktop-riser.svg",
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=DJ+Equipment+Riser+Stand&tag=offbeatdj-20",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "generic-speaker-stands",
+      "category": "stands",
+      "brand": "Planning Allowance",
+      "model": "Desktop Monitor Isolation Stands / Pads",
+      "price": 35,
+      "estimate_only": true,
+      "type": "Monitor Isolation Risers (Generic Planning Allowance)",
+      "ideal_for": "Decoupling studio monitors from desktop surfaces to stop bass resonance",
+      "tagline": "Acoustic foam or clamp-on desk stands to angle studio monitors directly at ear level.",
+      "image": "assets/img/products/generic-monitor-pad.svg",
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Studio+Monitor+Desktop+Stands&tag=offbeatdj-20",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "usb-sandisk-extreme",
+      "category": "storage",
+      "brand": "SanDisk",
+      "model": "Extreme PRO 128GB USB 3.2 Flash Drive",
+      "price": 28,
+      "read_speed": "Up to 420 MB/s",
+      "write_speed": "Up to 380 MB/s",
+      "chassis": "Solid aluminum metal casing",
+      "ideal_for": "Instant rekordbox / Engine DJ track loading on Pioneer CDJ-3000s and Denon Prime players",
+      "tagline": "Solid-state speed in a flash drive format — instant waveform rendering and zero playback lag.",
+      "image": "assets/img/products/sandisk-extreme-usb.svg",
+      "slug": "best-dj-usb-drives.html",
+      "amazon_search": "SanDisk Extreme PRO 128GB USB 3.2 Flash Drive",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=SanDisk+Extreme+PRO+128GB+USB+3.2+Flash+Drive&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "zzounds": {
+          "url": "https://www.zzounds.com/prodsearch?q=usb+flash+drive",
+          "status": "search_fallback",
+          "type": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=USB+Flash+Drive",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=SanDisk+USB+Flash+Drive",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "generic-backup-usb",
+      "category": "storage",
+      "brand": "Planning Allowance",
+      "model": "Dual USB 3.0 Flash Drives (Pair)",
+      "price": 18,
+      "estimate_only": true,
+      "type": "USB Flash Drive Pair (Generic Planning Allowance)",
+      "ideal_for": "Primary and backup USB sticks formatted for standalone DJ gear (rekordbox / Engine OS)",
+      "tagline": "Two reliable high-speed thumb drives for club DJ gigs — one primary drive and one emergency backup.",
+      "image": "assets/img/products/generic-usb-drive.svg",
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Dual+USB+3.0+Flash+Drive+DJ&tag=offbeatdj-20",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "mic-shure-sm58",
+      "category": "microphones",
+      "brand": "Shure",
+      "model": "SM58 Dynamic Vocal Microphone",
+      "price": 99,
+      "type": "Dynamic Cardioid",
+      "connector": "XLR 3-Pin",
+      "ideal_for": "Mobile wedding announcements, MCing, and live club vocals",
+      "tagline": "The legendary touring microphone with built-in spherical wind and pop filter.",
+      "image": "assets/img/products/shure-sm58.svg",
+      "slug": "how-to-dj-at-a-wedding.html",
+      "amazon_search": "Shure SM58 Dynamic Cardioid Vocal Microphone",
+      "image_type": "schematic_vector",
+      "provenance": "Offbeat Illustrated Spec Guide (2026)",
+      "license": "CC-BY-SA 4.0 / Offbeat Hardware Reference",
+      "attribution": "Offbeat Inc. Editorial Hardware Lab",
+      "visual_type": "Technical Vector Schematic",
+      "pick": "The default vocal mic",
+      "retailer_destinations": {
+        "zzounds": {
+          "sku": "SHUSM58",
+          "url": "https://www.zzounds.com/item--SHUSM58",
+          "status": "verified_in_stock",
+          "type": "exact",
+          "sold_as": "unit",
+          "note": "Active product listing ($109.00)"
+        },
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Shure+SM58+Dynamic+Vocal+Microphone&tag=offbeatdj-20",
+          "status": "search_fallback"
+        },
+        "sweetwater": {
+          "url": "https://www.sweetwater.com/store/search?s=Shure+SM58",
+          "status": "search_fallback"
+        },
+        "reverb": {
+          "url": "https://reverb.com/marketplace?query=Shure+SM58",
+          "status": "search_fallback"
+        }
+      },
+      "product_photo": {
+        "src": "assets/img/products/photos/mic-shure-sm58-commons.jpg",
+        "alt": "Shure SM58 handheld microphone",
+        "source": "https://commons.wikimedia.org/wiki/File:SM58%26Beta58a.jpg",
+        "rights_holder": "Iain Fergusson (Iainf)",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/",
+        "reuse_evidence": "Commons API for File:Shure SM58.jpg retrieved 2026-10-30 identifies Iain Fergusson as original author and Binksternet as derivative author, CC BY 2.5. This image is independently cropped from the Commons thumbnail of the original SM58&Beta58a photograph, not the requested derivative file.",
+        "attribution": "Iain Fergusson / Wikimedia Commons",
+        "modification": "Cropped left-hand SM58 from original photograph; Commons thumbnail re-encoded as JPEG and metadata stripped; no upscaling.",
+        "status": "verified_usable",
+        "fallback_image": "assets/img/products/shure-sm58.svg"
+      }
+    },
+    {
+      "id": "generic-budget-mic",
+      "category": "microphones",
+      "brand": "Planning Allowance",
+      "model": "Handheld Dynamic Vocal Mic with Cable",
+      "price": 39,
+      "estimate_only": true,
+      "type": "Entry Dynamic Vocal Mic (Generic Planning Allowance)",
+      "connector": "XLR / 1/4\" TS",
+      "ideal_for": "Party announcements, toasts, and emergency host voice without heavy touring durability",
+      "tagline": "Simple handheld dynamic microphone with bundled connection cable for straightforward DJ announcements.",
+      "image": "assets/img/products/generic-microphone.svg",
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Handheld+Dynamic+Microphone+DJ&tag=offbeatdj-20",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "generic-wireless-mic",
+      "category": "microphones",
+      "brand": "Planning Allowance",
+      "model": "Wireless Handheld Microphone System",
+      "price": 89,
+      "estimate_only": true,
+      "type": "Wireless Handheld Mic System (Generic Planning Allowance)",
+      "connector": "1/4\" TS / XLR Receiver Out",
+      "ideal_for": "Roaming wedding MCs, mobile banquet hosting, and cable-free event announcements",
+      "tagline": "Cordless handheld microphone system with receiver plugging directly into your DJ controller mic in.",
+      "image": "assets/img/products/generic-microphone.svg",
+      "retailer_destinations": {
+        "amazon": {
+          "url": "https://www.amazon.com/s?k=Wireless+Microphone+System+DJ&tag=offbeatdj-20",
+          "status": "search_fallback"
+        }
+      }
+    },
+    {
+      "id": "cable-aux-trs-allowance",
+      "category": "cables",
+      "brand": "Estimated accessory",
+      "model": "3.5 mm stereo mini-jack to dual 1/4-inch TS cable (allowance)",
+      "price": 15,
+      "estimate_only": true,
+      "no_retailer_link": true,
+      "price_basis": "Planning allowance of $15 checked 2026-10-27. This is a budget allowance, not a verified product listing.",
+      "estimate_note": "One 3.5 mm plug splits into two 1/4-inch plugs, one per independently powered cabinet. Offbeat does not recommend a single retailer SKU: confirm plug length and jack type at both ends.",
+      "cable": {
+        "a": "jack35",
+        "b": "ts",
+        "channels": 2,
+        "a_plugs": 1,
+        "b_plugs": 2,
+        "balanced": false,
+        "pack_of": 1
+      },
+      "ideal_for": "Controllers with a 3.5 mm master output feeding monitors that only have 1/4-inch inputs (Yamaha HS5, KRK ROKIT 5 G4)",
+      "tagline": "A planning allowance for the lead this socket combination needs. No specific product is recommended: confirm the plugs at both ends before ordering.",
+      "image": "assets/img/products/allowance-jack35-ts.svg",
+      "image_type": "illustrative_vector",
+      "provenance": "Offbeat planning allowance (2026)",
+      "license": "Original Offbeat planning data"
+    },
+    {
+      "id": "cable-aux-xlr-allowance",
+      "category": "cables",
+      "brand": "Estimated accessory",
+      "model": "3.5 mm stereo mini-jack to dual XLR cable (allowance)",
+      "price": 18,
+      "estimate_only": true,
+      "no_retailer_link": true,
+      "price_basis": "Planning allowance of $18 checked 2026-10-27. This is a budget allowance, not a verified product listing.",
+      "estimate_note": "An unbalanced 3.5 mm output into XLR inputs stays unbalanced; keep the run short. Offbeat does not recommend a single retailer SKU.",
+      "cable": {
+        "a": "jack35",
+        "b": "xlr",
+        "channels": 2,
+        "a_plugs": 1,
+        "b_plugs": 2,
+        "balanced": false,
+        "pack_of": 1
+      },
+      "ideal_for": "Controllers with only a 3.5 mm master output feeding powered speakers or a PA that only take XLR",
+      "tagline": "A planning allowance for the lead this socket combination needs. No specific product is recommended: confirm the plugs at both ends before ordering.",
+      "image": "assets/img/products/allowance-jack35-xlr.svg",
+      "image_type": "illustrative_vector",
+      "provenance": "Offbeat planning allowance (2026)",
+      "license": "Original Offbeat planning data"
+    },
+    {
+      "id": "cable-rca-xlr-allowance",
+      "category": "cables",
+      "brand": "Estimated accessory",
+      "model": "Dual RCA to dual XLR cable (allowance)",
+      "price": 18,
+      "estimate_only": true,
+      "no_retailer_link": true,
+      "price_basis": "Planning allowance of $18 checked 2026-10-27. This is a budget allowance, not a verified product listing.",
+      "estimate_note": "The cable plugs in, but the signal stays unbalanced: it cannot become balanced. Offbeat does not recommend a single retailer SKU.",
+      "cable": {
+        "a": "rca",
+        "b": "xlr",
+        "channels": 2,
+        "a_plugs": 2,
+        "b_plugs": 2,
+        "balanced": false,
+        "pack_of": 1
+      },
+      "ideal_for": "RCA master output feeding a powered speaker or PA with XLR inputs only",
+      "tagline": "A planning allowance for the lead this socket combination needs. No specific product is recommended: confirm the plugs at both ends before ordering.",
+      "image": "assets/img/products/allowance-rca-xlr.svg",
+      "image_type": "illustrative_vector",
+      "provenance": "Offbeat planning allowance (2026)",
+      "license": "Original Offbeat planning data"
+    },
+    {
+      "id": "cable-trs-trs-allowance",
+      "category": "cables",
+      "brand": "Estimated accessory",
+      "model": "Two 1/4-inch TRS cables (allowance)",
+      "price": 20,
+      "estimate_only": true,
+      "no_retailer_link": true,
+      "price_basis": "Planning allowance of $20 checked 2026-10-27. This is a budget allowance, not a verified product listing.",
+      "estimate_note": "Two balanced leads, one per cabinet. Offbeat does not recommend a single retailer SKU.",
+      "cable": {
+        "a": "trs",
+        "b": "trs",
+        "channels": 2,
+        "a_plugs": 2,
+        "b_plugs": 2,
+        "balanced": true,
+        "pack_of": 2
+      },
+      "ideal_for": "Controllers with 1/4-inch TRS master outputs feeding monitors with 1/4-inch inputs",
+      "tagline": "A planning allowance for the lead this socket combination needs. No specific product is recommended: confirm the plugs at both ends before ordering.",
+      "image": "assets/img/products/allowance-trs-trs.svg",
+      "image_type": "illustrative_vector",
+      "provenance": "Offbeat planning allowance (2026)",
+      "license": "Original Offbeat planning data"
+    },
+    {
+      "id": "cable-trs-xlr-allowance",
+      "category": "cables",
+      "brand": "Estimated accessory",
+      "model": "Two 1/4-inch TRS to XLR cables (allowance)",
+      "price": 22,
+      "estimate_only": true,
+      "no_retailer_link": true,
+      "price_basis": "Planning allowance of $22 checked 2026-10-27. This is a budget allowance, not a verified product listing.",
+      "estimate_note": "Two balanced leads, one per cabinet. Offbeat does not recommend a single retailer SKU.",
+      "cable": {
+        "a": "trs",
+        "b": "xlr",
+        "channels": 2,
+        "a_plugs": 2,
+        "b_plugs": 2,
+        "balanced": true,
+        "pack_of": 2
+      },
+      "ideal_for": "Controllers with 1/4-inch TRS master outputs feeding XLR-only powered speakers",
+      "tagline": "A planning allowance for the lead this socket combination needs. No specific product is recommended: confirm the plugs at both ends before ordering.",
+      "image": "assets/img/products/allowance-trs-xlr.svg",
+      "image_type": "illustrative_vector",
+      "provenance": "Offbeat planning allowance (2026)",
+      "license": "Original Offbeat planning data"
+    },
+    {
+      "id": "cable-xlr-trs-allowance",
+      "category": "cables",
+      "brand": "Estimated accessory",
+      "model": "Two XLR to 1/4-inch TRS cables (allowance)",
+      "price": 22,
+      "estimate_only": true,
+      "no_retailer_link": true,
+      "price_basis": "Planning allowance of $22 checked 2026-10-27. This is a budget allowance, not a verified product listing.",
+      "estimate_note": "Two balanced leads, one per cabinet. Offbeat does not recommend a single retailer SKU.",
+      "cable": {
+        "a": "xlr",
+        "b": "trs",
+        "channels": 2,
+        "a_plugs": 2,
+        "b_plugs": 2,
+        "balanced": true,
+        "pack_of": 2
+      },
+      "ideal_for": "Controllers with XLR master outputs feeding monitors that only have 1/4-inch inputs",
+      "tagline": "A planning allowance for the lead this socket combination needs. No specific product is recommended: confirm the plugs at both ends before ordering.",
+      "image": "assets/img/products/allowance-trs-xlr.svg",
+      "image_type": "illustrative_vector",
+      "provenance": "Offbeat planning allowance (2026)",
+      "license": "Original Offbeat planning data"
+    },
+    {
+      "id": "cable-ts-trs-allowance",
+      "category": "cables",
+      "brand": "Estimated accessory",
+      "model": "Two 1/4-inch TS cables (allowance)",
+      "price": 15,
+      "estimate_only": true,
+      "no_retailer_link": true,
+      "price_basis": "Planning allowance of $15 checked 2026-10-27. This is a budget allowance, not a verified product listing.",
+      "estimate_note": "Two unbalanced leads, one per cabinet. Offbeat does not recommend a single retailer SKU.",
+      "cable": {
+        "a": "ts",
+        "b": "ts",
+        "channels": 2,
+        "a_plugs": 2,
+        "b_plugs": 2,
+        "balanced": false,
+        "pack_of": 2
+      },
+      "ideal_for": "Controllers with unbalanced 1/4-inch master outputs feeding monitors with 1/4-inch inputs",
+      "tagline": "A planning allowance for the lead this socket combination needs. No specific product is recommended: confirm the plugs at both ends before ordering.",
+      "image": "assets/img/products/allowance-ts-ts.svg",
+      "image_type": "illustrative_vector",
+      "provenance": "Offbeat planning allowance (2026)",
+      "license": "Original Offbeat planning data"
+    }
+  ],
+  "presets": [
+    {
+      "id": "bedroom-starter",
+      "name": "The Bedroom Starter",
+      "badge": "Est. $627 total",
+      "desc": "DDJ-FLX4, HD 25 and DM-40D with included speaker cable. Assumes you already own a compatible phone/tablet; verify rekordbox mobile, USB connection and separate 9V/3A power (not priced). No laptop purchase is required for this supported route.",
+      "slots": {
+        "controllers": "pioneer-ddj-flx4",
+        "headphones": "sennheiser-hd25",
+        "speakers": "pioneer-dm40d",
+        "laptops": "existing-mobile-device"
+      }
+    },
+    {
+      "id": "club-ready",
+      "name": "The Club-Ready Rig",
+      "badge": "Est. $3,360 total",
+      "desc": "Club-standard 4-channel controller with jog displays, industry-standard HD 25 headphones, bi-amped Yamaha 5-inch monitors, balanced XLR cabling, and USB 3.2 flash drive for CDJ export.",
+      "slots": {
+        "controllers": "pioneer-ddj-flx10",
+        "headphones": "sennheiser-hd25",
+        "speakers": "yamaha-hs5",
+        "laptops": "macbook-air-m2",
+        "cables": "cable-xlr-xlr",
+        "stands": "laptop-stand-pyle",
+        "storage": "usb-sandisk-extreme"
+      }
+    },
+    {
+      "id": "mobile-pro",
+      "name": "The Mobile & Wedding Pro",
+      "badge": "Est. $3,102 total",
+      "desc": "Standalone 4-channel console with 10-inch touchscreen (no laptop required), 15-inch 1300W JBL PA speaker, Shure SM58 vocal mic, headphones, and balanced cables.",
+      "slots": {
+        "controllers": "denon-prime-4-plus",
+        "headphones": "ath-m50x",
+        "speakers": "jbl-eon-715",
+        "laptops": "standalone-usb-only",
+        "microphones": "mic-shure-sm58",
+        "cables": "cable-xlr-xlr",
+        "storage": "usb-sandisk-extreme"
+      }
+    },
+    {
+      "id": "traktor-techno",
+      "name": "The Traktor Techno Specialist",
+      "badge": "Est. $1,780 total",
+      "desc": "Precision Traktor Kontrol S2 MK3 controller, Sony MDR-7506 reference monitoring, punchy KRK Classic 5 monitors, RCA-to-TRS cables, and laptop riser.",
+      "slots": {
+        "controllers": "traktor-kontrol-s2-mk3",
+        "headphones": "sony-mdr-7506",
+        "speakers": "krk-classic-5-pair",
+        "laptops": "macbook-air-m2",
+        "cables": "cable-rca-trs",
+        "stands": "laptop-stand-pyle"
+      }
+    }
+  ],
+  "schema": {
+    "version": 2,
+    "connectors": {
+      "xlr": "3-pin XLR, balanced",
+      "trs": "1/4-inch TRS jack, capable of a balanced connection",
+      "ts": "1/4-inch TS plug, unbalanced",
+      "rca": "RCA phono, unbalanced",
+      "jack35": "3.5 mm stereo mini-jack",
+      "combo_xlr_trs": "combined XLR / 1/4-inch socket (accepts an XLR plug or a TRS/TS plug)"
+    },
+    "notes": [
+      "A shopping quantity is a retail box, not a cabinet: speaker_units states how many cabinets one box contains.",
+      "connection.feeds_per_box is the number of separately powered destinations one box must feed. A master/slave desktop pair feeds one cabinet; two independently powered monitors feed two.",
+      "connection.channels_per_feed is 2 when one cabinet accepts a stereo input pair and 1 when every cabinet takes a single mono channel.",
+      "included_cables lists leads that ship in the box, with the number of feeds they cover. A lead in the box is never a purchase.",
+      "cable.a and cable.b are the plug families at the source and speaker end. b_plugs is how many speaker-end plugs one purchase provides; pack_of is how many physical leads one purchase contains.",
+      "Items flagged estimate_only are planning allowances, not verified retailer products: they carry a cost but no SKU and no retailer link.",
+      "A lead in the box is a passive conductor assembly: the same plugs carry signal either way round, so included_cables entries are matched in both orientations. Set \"directional\": true on any lead that contains electronics (a DI box, an active converter, a USB audio adapter) and it will only be matched in its documented direction.",
+      "controller.outputs[] entries are physical sockets. One stereo output feeds one speaker line; a second line needs its own output. The model reports that as an unresolved route instead of pricing another cable, because Offbeat has no verified splitter to sell."
+    ]
+  }
+}
